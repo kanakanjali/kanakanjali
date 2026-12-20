@@ -21,7 +21,6 @@ Passionate about building things for the web and contributing to the open source
 - 💻 Focused on **web development** and building cool things
 - 🎵 Music is always on while coding
 - 💡 Curious mind, consistent effort, creative approach
-- 🌐 Check out my [portfolio](https://kanakanjali.github.io/Portfolio/)
 
 <br/>
 
